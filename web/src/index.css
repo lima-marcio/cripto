@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-bg: #0b0d0c;
+  --color-panel: #101312;
+  --color-raise: #171b19;
+  --color-line: #232826;
+  --color-ink: #e9ece8;
+  --color-muted: #6f7772;
+  --color-accent: #e8c547;
+  --color-up: #3ddc97;
+  --color-down: #ff6b57;
+
+  --font-display: 'Space Grotesk Variable', ui-sans-serif, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+html {
+  background: var(--color-bg);
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-accent) 35%, transparent);
+}
