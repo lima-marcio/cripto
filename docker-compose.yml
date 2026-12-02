@@ -1,0 +1,10 @@
+# Só a API roda no Docker. O frontend roda com o Vite (npm run dev em web/, porta 8200),
+# que repassa /api e /hubs para http://localhost:5080.
+services:
+  api:
+    build:
+      context: .
+      dockerfile: src/Cripto.Api/Dockerfile
+    ports:
+      - "127.0.0.1:5080:8080"
+    restart: unless-stopped
